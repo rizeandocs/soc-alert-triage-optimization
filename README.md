@@ -86,8 +86,8 @@ soc-alert-triage-optimization/
 ```
 
 ### Next Steps
-- Record executive presentation video
-- Discuss limitations and improvements
+- Record executive presentation video: completed and submitted
+- Future improvements: use real SOC data, add analyst experience and fatigue, and build the response-time limit into the optimization itself
 
 ## Technologies
 - Python
